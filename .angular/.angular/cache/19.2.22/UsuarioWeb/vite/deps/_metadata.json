@@ -1,0 +1,322 @@
+{
+  "hash": "1c7b324f",
+  "configHash": "10a9a303",
+  "lockfileHash": "0ccea39f",
+  "browserHash": "166507fa",
+  "optimized": {
+    "@angular/cdk/bidi": {
+      "src": "../../../../../../node_modules/@angular/cdk/fesm2022/bidi.mjs",
+      "file": "@angular_cdk_bidi.js",
+      "fileHash": "bc8b54e5",
+      "needsInterop": false
+    },
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "6e7ff656",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "54d9ed39",
+      "needsInterop": false
+    },
+    "@angular/common/locales/en": {
+      "src": "../../../../../../node_modules/@angular/common/locales/en.js",
+      "file": "@angular_common_locales_en.js",
+      "fileHash": "d2773f1d",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "3953e869",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "749175a5",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "349968d5",
+      "needsInterop": false
+    },
+    "@angular/platform-browser/animations": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/animations.mjs",
+      "file": "@angular_platform-browser_animations.js",
+      "fileHash": "0f1ba9b7",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "169ebb78",
+      "needsInterop": false
+    },
+    "@ant-design/icons-angular/icons": {
+      "src": "../../../../../../node_modules/@ant-design/icons-angular/fesm2022/ant-design-icons-angular-icons.mjs",
+      "file": "@ant-design_icons-angular_icons.js",
+      "fileHash": "1f6b4e63",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/avatar": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-avatar.mjs",
+      "file": "ng-zorro-antd_avatar.js",
+      "fileHash": "afff4e27",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/button": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-button.mjs",
+      "file": "ng-zorro-antd_button.js",
+      "fileHash": "080513f1",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/card": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-card.mjs",
+      "file": "ng-zorro-antd_card.js",
+      "fileHash": "a50a7cf7",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/core/transition-patch": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-core-transition-patch.mjs",
+      "file": "ng-zorro-antd_core_transition-patch.js",
+      "fileHash": "045d2413",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/core/wave": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-core-wave.mjs",
+      "file": "ng-zorro-antd_core_wave.js",
+      "fileHash": "78cbe9aa",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/form": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-form.mjs",
+      "file": "ng-zorro-antd_form.js",
+      "fileHash": "d689b166",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/grid": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-grid.mjs",
+      "file": "ng-zorro-antd_grid.js",
+      "fileHash": "fda3db24",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/i18n": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-i18n.mjs",
+      "file": "ng-zorro-antd_i18n.js",
+      "fileHash": "845167ec",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/icon": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-icon.mjs",
+      "file": "ng-zorro-antd_icon.js",
+      "fileHash": "a15cdde8",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/input": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-input.mjs",
+      "file": "ng-zorro-antd_input.js",
+      "fileHash": "45ef67c9",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/layout": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-layout.mjs",
+      "file": "ng-zorro-antd_layout.js",
+      "fileHash": "6aa2e630",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/menu": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-menu.mjs",
+      "file": "ng-zorro-antd_menu.js",
+      "fileHash": "9ae9752a",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/pagination": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-pagination.mjs",
+      "file": "ng-zorro-antd_pagination.js",
+      "fileHash": "2fb442c4",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/popconfirm": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-popconfirm.mjs",
+      "file": "ng-zorro-antd_popconfirm.js",
+      "fileHash": "5e199787",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/table": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-table.mjs",
+      "file": "ng-zorro-antd_table.js",
+      "fileHash": "01532ac1",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/tag": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-tag.mjs",
+      "file": "ng-zorro-antd_tag.js",
+      "fileHash": "b29f669f",
+      "needsInterop": false
+    },
+    "rxjs": {
+      "src": "../../../../../../node_modules/rxjs/dist/esm5/index.js",
+      "file": "rxjs.js",
+      "fileHash": "9385f020",
+      "needsInterop": false
+    },
+    "rxjs/operators": {
+      "src": "../../../../../../node_modules/rxjs/dist/esm5/operators/index.js",
+      "file": "rxjs_operators.js",
+      "fileHash": "b3c299c2",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/message": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-message.mjs",
+      "file": "ng-zorro-antd_message.js",
+      "fileHash": "01b70dd4",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/checkbox": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-checkbox.mjs",
+      "file": "ng-zorro-antd_checkbox.js",
+      "fileHash": "430544c6",
+      "needsInterop": false
+    },
+    "ng-zorro-antd/spin": {
+      "src": "../../../../../../node_modules/ng-zorro-antd/fesm2022/ng-zorro-antd-spin.mjs",
+      "file": "ng-zorro-antd_spin.js",
+      "fileHash": "55eb4b9d",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-5RBGQDDV": {
+      "file": "chunk-5RBGQDDV.js"
+    },
+    "chunk-HRMFLKJQ": {
+      "file": "chunk-HRMFLKJQ.js"
+    },
+    "chunk-26SCOYBP": {
+      "file": "chunk-26SCOYBP.js"
+    },
+    "chunk-73MODTUU": {
+      "file": "chunk-73MODTUU.js"
+    },
+    "chunk-ZEGQER54": {
+      "file": "chunk-ZEGQER54.js"
+    },
+    "chunk-CCHNPOIX": {
+      "file": "chunk-CCHNPOIX.js"
+    },
+    "chunk-LVLIIVIE": {
+      "file": "chunk-LVLIIVIE.js"
+    },
+    "chunk-2YDLJFJC": {
+      "file": "chunk-2YDLJFJC.js"
+    },
+    "chunk-TYEUZDLO": {
+      "file": "chunk-TYEUZDLO.js"
+    },
+    "chunk-MZV4V24M": {
+      "file": "chunk-MZV4V24M.js"
+    },
+    "chunk-5KIBDP2Z": {
+      "file": "chunk-5KIBDP2Z.js"
+    },
+    "chunk-TXJDHLPT": {
+      "file": "chunk-TXJDHLPT.js"
+    },
+    "chunk-6B6JKJK3": {
+      "file": "chunk-6B6JKJK3.js"
+    },
+    "chunk-6XENVTGJ": {
+      "file": "chunk-6XENVTGJ.js"
+    },
+    "chunk-RNKDFFZC": {
+      "file": "chunk-RNKDFFZC.js"
+    },
+    "chunk-RI44RSYK": {
+      "file": "chunk-RI44RSYK.js"
+    },
+    "chunk-6FJUYKXD": {
+      "file": "chunk-6FJUYKXD.js"
+    },
+    "chunk-IKOX7ERT": {
+      "file": "chunk-IKOX7ERT.js"
+    },
+    "chunk-OIBNGD5S": {
+      "file": "chunk-OIBNGD5S.js"
+    },
+    "chunk-ZKHD3C5T": {
+      "file": "chunk-ZKHD3C5T.js"
+    },
+    "chunk-N7IZIRWV": {
+      "file": "chunk-N7IZIRWV.js"
+    },
+    "chunk-CVXGSNLE": {
+      "file": "chunk-CVXGSNLE.js"
+    },
+    "chunk-EGCWSAGY": {
+      "file": "chunk-EGCWSAGY.js"
+    },
+    "chunk-F4FL4MTR": {
+      "file": "chunk-F4FL4MTR.js"
+    },
+    "chunk-VOZG3NTQ": {
+      "file": "chunk-VOZG3NTQ.js"
+    },
+    "chunk-T5SYS6ZP": {
+      "file": "chunk-T5SYS6ZP.js"
+    },
+    "chunk-2SJ2DHYL": {
+      "file": "chunk-2SJ2DHYL.js"
+    },
+    "chunk-BQ76GOFF": {
+      "file": "chunk-BQ76GOFF.js"
+    },
+    "chunk-2EZFKNMN": {
+      "file": "chunk-2EZFKNMN.js"
+    },
+    "chunk-J3RSET76": {
+      "file": "chunk-J3RSET76.js"
+    },
+    "chunk-ZGSFXD2R": {
+      "file": "chunk-ZGSFXD2R.js"
+    },
+    "chunk-WJCK65U3": {
+      "file": "chunk-WJCK65U3.js"
+    },
+    "chunk-VNKDI2AC": {
+      "file": "chunk-VNKDI2AC.js"
+    },
+    "chunk-FW2OZC6Q": {
+      "file": "chunk-FW2OZC6Q.js"
+    },
+    "chunk-QG5DBP2E": {
+      "file": "chunk-QG5DBP2E.js"
+    },
+    "chunk-2EIE44QN": {
+      "file": "chunk-2EIE44QN.js"
+    },
+    "chunk-WART6XYG": {
+      "file": "chunk-WART6XYG.js"
+    },
+    "chunk-GBLK4HJH": {
+      "file": "chunk-GBLK4HJH.js"
+    },
+    "chunk-QCX4XGGK": {
+      "file": "chunk-QCX4XGGK.js"
+    },
+    "chunk-3LZ7TQJT": {
+      "file": "chunk-3LZ7TQJT.js"
+    },
+    "chunk-3SRVZXQZ": {
+      "file": "chunk-3SRVZXQZ.js"
+    },
+    "chunk-WDMUDEB6": {
+      "file": "chunk-WDMUDEB6.js"
+    }
+  }
+}
